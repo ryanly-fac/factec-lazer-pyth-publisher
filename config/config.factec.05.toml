@@ -1,0 +1,438 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'Crypto.PRIME/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'PRIME/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XDC/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'XDC/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PYUSD/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'PYUSD/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MYRO/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'MYRO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.COQ/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'COQ/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDY/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'USDY/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WEN/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'WEN/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.POL/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'POL/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TOKEN/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'TOKEN/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BOBA/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'BOBA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NEON/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'NEON/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SCA/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'SCA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LL/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'LL/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MODE/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'MODE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TURBOS/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'TURBOS/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.METH/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'METH/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TENET/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'TENET/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.KMNO/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'KMNO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DRIFT/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'DRIFT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TAIKO/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'TAIKO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BLAST/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'BLAST/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MOG/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'MOG/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AVAIL/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'AVAIL/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DEGEN/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'DEGEN/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DEEP/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'DEEP/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DBR/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'DBR/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BBSOL/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'BBSOL/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AURORA/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'AURORA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ZEX/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'ZEX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAVX/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'NAVX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.COOK/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'COOK/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PONKE/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'PONKE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SPX6900/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'SPX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BGB/USD'
+datasource_exchange = 'bitget'
+datasource_ticker = 'BGB/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ORDER/USD'
+datasource_exchange = 'bitget'
+datasource_ticker = 'ORDER/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BITCOIN/USD'
+datasource_exchange = 'bitget'
+datasource_ticker = 'BITCOIN/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PNUT/USD'
+datasource_exchange = 'bitget'
+datasource_ticker = 'PNUT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LUCE/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'LUCE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BODEN/USD'
+datasource_exchange = 'kraken'
+datasource_ticker = 'BODEN/USD'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AKT/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'AKT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GT/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'GT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WOJAK/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'WOJAK/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AERO/USD'
+datasource_exchange = 'coinbase'
+datasource_ticker = 'AERO/USD'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XRD/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'XRD/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.POPCAT/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'POPCAT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HT/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'HT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RED/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'RED/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BMT/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BMT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TEST1/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'JELLYJELLY/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WAL/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'WAL/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.K/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'KINTO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AERGO/USD'
+datasource_exchange = 'coinbase'
+datasource_ticker = 'AERGO/USD'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AMI/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'AMI/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BABY/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BABY/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.INIT/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'INIT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+
+[[publisher.product]]
+symbol = 'Crypto.MAG7-SSI/USD'
+datasource_exchange = 'gateio'
+datasource_ticker = 'MAG7SSI/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.OOGA/USD'
+datasource_exchange = 'coinex'
+datasource_ticker = 'OOGA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PROMPT/USD'
+datasource_exchange = 'bitget'
+datasource_ticker = 'PROMPT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WCT/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'WCT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ZORA/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'ZORA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HYPER/USD'
+datasource_exchange = 'bybit'
+datasource_ticker = 'HYPER/USDT'
+fee = 0.00075
+amount_by_quote = 1

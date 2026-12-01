@@ -1,0 +1,2048 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'FX.AUD/CAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/CAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CAD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CAD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/CHF'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/CHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/NZD'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/NZD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CAD/CHF'
+datasource_exchange = 'fx'
+datasource_ticker = 'CAD/CHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CHF/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CHF/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/AUD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/AUD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/CAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/CAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/CHF'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/CHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/GBP'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/GBP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/NOK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/NOK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/NZD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/NZD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/SEK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/SEK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/AUD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/AUD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/CAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/CAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/CHF'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/CHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/NZD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/NZD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/CAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/CAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/CHF'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/CHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/TRY'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/TRY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/NOK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/NOK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CHF'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/USD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/USD'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/USD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CNH'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CNH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/USD'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SGD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SGD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/ZAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/ZAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BRL'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BRL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SEK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SEK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MXN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MXN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/HKD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/HKD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Metal.XAG/USD'
+datasource_exchange = 'fx'
+datasource_ticker = 'XAG/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Metal.XAU/USD'
+datasource_exchange = 'fx'
+datasource_ticker = 'XAU/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/IDR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/IDR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/PEN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/PEN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/PHP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/PHP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/TWD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/TWD'
+fee = 1
+amount_by_quote = 1
+
+
+[[publisher.product]]
+symbol = 'FX.USD/KRW'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/COP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/COP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/INR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/INR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CLP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CLP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AED/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'AED/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.ALL/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'ALL/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.ARS/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'ARS/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/DKK'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/DKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/HKD'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/HKD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/NOK'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/NOK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/SEK'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/SEK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.AUD/SGD'
+datasource_exchange = 'fx'
+datasource_ticker = 'AUD/SGD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.BGN/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'BGN/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.BRL/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'BRL/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.BWP/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'BWP/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CLP/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CLP/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CNH/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CNH/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CNY/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CNY/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.COP/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'COP/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CRC/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CRC/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.CZK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'CZK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.DKK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'DKK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EGP/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'EGP/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/AED'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/AED'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/ALL'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/ALL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/ARS'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/ARS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/BGN'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/BGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/BHD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/BHD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/BRL'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/BRL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/CLP'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/CLP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/CNY'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/CNY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/COP'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/COP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/CZK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/CZK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/DKK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/DKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/EGP'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/EGP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/GHS'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/GHS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/HKD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/HKD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/HRK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/HRK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/HUF'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/HUF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/IDR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/IDR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/ILS'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/ILS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/INR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/INR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/ISK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/ISK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/KES'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/KES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/KRW'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/KWD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/KWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/KZT'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/KZT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/MAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/MAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/MMK'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/MMK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/MUR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/MUR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/MXN'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/MXN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/MYR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/MYR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/NGN'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/NGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/OMR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/OMR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/PHP'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/PHP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/PLN'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/PLN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/QAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/QAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/RON'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/RON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/RSD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/RSD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/RUB'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/RUB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/RWF'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/RWF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/SAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/SAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/SGD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/SGD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/THB'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/THB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/TND'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/TND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/TRY'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/TRY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/TWD'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/TWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/TZS'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/TZS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/UAH'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/UAH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/UGX'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/UGX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/VND'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/VND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/ZAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/ZAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.EUR/ZMW'
+datasource_exchange = 'fx'
+datasource_ticker = 'EUR/ZMW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.FJD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'FJD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/AED'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/AED'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/ALL'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/ALL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/ARS'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/ARS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/BGN'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/BGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/BHD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/BHD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/BRL'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/BRL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/CLP'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/CLP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/CNY'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/CNY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/COP'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/COP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/CRC'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/CRC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/CZK'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/CZK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/DKK'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/DKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/EGP'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/EGP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/GHS'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/GHS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/HKD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/HKD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/HRK'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/HRK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/HUF'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/HUF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/IDR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/IDR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/ILS'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/ILS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/INR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/INR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/KES'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/KES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/KRW'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/KWD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/KWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/KZT'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/KZT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/MAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/MAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/MMK'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/MMK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/MUR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/MUR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/MXN'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/MXN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/MYR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/MYR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/NGN'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/NGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/NOK'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/NOK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/OMR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/OMR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/PHP'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/PHP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/PLN'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/PLN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/QAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/QAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/RON'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/RON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/RSD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/RSD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/RUB'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/RUB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/RWF'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/RWF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/SAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/SAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/SEK'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/SEK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/SGD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/SGD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/THB'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/THB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/TND'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/TND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/TRY'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/TRY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/TWD'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/TWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/TZS'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/TZS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/UAH'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/UAH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/UGX'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/UGX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/VND'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/VND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/ZAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/ZAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.GBP/ZMW'
+datasource_exchange = 'fx'
+datasource_ticker = 'GBP/ZMW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.HKD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'HKD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.HRK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'HRK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.HUF/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'HUF/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.IDR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'IDR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.ILS/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'ILS/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.INR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'INR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.KRW/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'KRW/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.KWD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'KWD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.MWK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'MWK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.MXN/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'MXN/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.MYR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'MYR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NOK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'NOK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/DKK'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/DKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/HKD'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/HKD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/NOK'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/NOK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/SEK'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/SEK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.NZD/SGD'
+datasource_exchange = 'fx'
+datasource_ticker = 'NZD/SGD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.PEN/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'PEN/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.PGK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'PGK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.PHP/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'PHP/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.PKR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'PKR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.PLN/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'PLN/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.QAR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'QAR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.RON/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'RON/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.RSD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'RSD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.RUB/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'RUB/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.SAR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'SAR/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.SEK/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'SEK/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.SGD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'SGD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.THB/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'THB/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.TRY/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'TRY/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.TWD/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'TWD/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/AED'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/AED'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/AFN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/AFN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/ALL'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/ALL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/AOA'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/AOA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/ARS'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/ARS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/AWG'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/AWG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/AZN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/AZN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BBD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BBD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BDT'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BDT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BGN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BHD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BHD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BMD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BMD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BSD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BSD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BWP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BWP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/BZD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/BZD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CNY'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CNY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CRC'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CRC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CUP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CUP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CVE'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CVE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/CZK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/CZK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/DJF'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/DJF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/DKK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/DKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/DOP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/DOP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/DZD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/DZD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/EGP'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/EGP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/GEL'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/GEL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/GHS'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/GHS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/GNF'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/GNF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/GTQ'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/GTQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/GYD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/GYD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/HNL'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/HNL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/HRK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/HRK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/HTG'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/HTG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/HUF'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/HUF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/ILS'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/ILS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/IQD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/IQD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/ISK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/ISK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/JMD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/JMD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/JOD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/JOD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/KES'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/KES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/KWD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/KWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/KZT'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/KZT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/LAK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/LAK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/LKR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/LKR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/LRD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/LRD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/LYD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/LYD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MAD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MDL'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MDL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MNT'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MNT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MUR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MUR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MWK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MWK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MYR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MYR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/MZN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/MZN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/NGN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/NGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/NIO'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/NIO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/NPR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/NPR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/OMR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/OMR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/PAB'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/PAB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/PGK'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/PGK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/PKR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/PKR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/PLN'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/PLN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/QAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/QAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/RON'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/RON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/RSD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/RSD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/RUB'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/RUB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/RWF'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/RWF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SAR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SCR'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SCR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SDG'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SDG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SLL'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SLL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/SOS'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/SOS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/STD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/STD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/THB'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/THB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/TND'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/TND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/TTD'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/TTD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/TZS'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/TZS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/UAH'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/UAH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/UGX'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/UGX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/UYU'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/UYU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/UZS'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/UZS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/VES'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/VES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/VND'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/VND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/VUV'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/VUV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/XOF'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/XOF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/YER'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/YER'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.USD/ZMW'
+datasource_exchange = 'fx'
+datasource_ticker = 'USD/ZMW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.VND/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'VND/JPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'FX.ZAR/JPY'
+datasource_exchange = 'fx'
+datasource_ticker = 'ZAR/JPY'
+fee = 1
+amount_by_quote = 1

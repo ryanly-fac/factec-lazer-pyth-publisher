@@ -1,0 +1,235 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'Crypto.APXETH/PXETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'APXETH/PXETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CBETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'CBETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CDCETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'CDCETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ETHX/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'ETHX/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EZETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'EZETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FUSDC/USDC.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'FUSDC/USD'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.METH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'METH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'RETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RSETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'RSETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RSWETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'RSWETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SFRXETH/FRXETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SFRXETH/FRXETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'STETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STONE/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'STONE/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STUSD/USDA.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'STUSD/USDA'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SUSDE/USDE.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SUSDE/USDE'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SUSDS/USDS.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SUSDS/USDS'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SWETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SWETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SYRUPUSDC/USDC.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SYRUPUSDC/USDC'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ULTRAETHS/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'WSTETH/STETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDY/USD.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'USDY/USD'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USYC/USD.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'USYC/USD'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WBETH/BETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'WBETH/BETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WEETH/EETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'WEETH/EETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WSTETH/STETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'WSTETH/STETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WUSDM/USDM.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'WUSDM/USDM'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FRXETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'FRXETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LSETH/ETH.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'LSETH/ETH'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SFRAX/FRAX.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SFRAX/FRAX'
+fee = 0.0001
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SYRUPUSDT/USDT.RR'
+datasource_exchange = 'contract-eth'
+datasource_ticker = 'SYRUPUSDT/USDT'
+fee = 0.0001
+amount_by_quote = 1
+
+#[[publisher.product]]
+#symbol = 'Crypto.EETH/ETH.RR'
+#datasource_exchange = 'contract-eth'
+#datasource_ticker = ''
+#fee = 0.0001
+#amount_by_quote = 1
+#
+#[[publisher.product]]
+#symbol = 'Crypto.SYRUPUSDC/USD.RR'
+#datasource_exchange = 'contract-eth'
+#datasource_ticker = ''
+#fee = 0.0001
+#amount_by_quote = 1
+#
+#[[publisher.product]]
+#symbol = 'Crypto.APXETH/ETH.RR'
+#datasource_exchange = 'contract-eth'
+#datasource_ticker = ''
+#fee = 0.0001
+#amount_by_quote = 1
+#

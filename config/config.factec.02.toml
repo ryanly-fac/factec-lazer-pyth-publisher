@@ -1,0 +1,353 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'Crypto.LDO/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'LDO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BONK/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BONK/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ALGO/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ALGO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GALA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'GALA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FLOW/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'FLOW/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AAVE/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'AAVE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BEAM/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BEAMX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ENA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ENA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.QNT/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'QNT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BTT/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BTTC/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DYDX/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'DYDX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EGLD/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'EGLD/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AXS/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'AXS/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CHZ/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'CHZ/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WLD/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'WLD/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.W/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'W/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SAND/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'SAND/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XEC/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'XEC/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XTZ/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'XTZ/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CFX/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'CFX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MINA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'MINA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SNX/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'SNX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ORDI/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ORDI/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STRK/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'STRK/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BOME/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BOME/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MANA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'MANA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GNO/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'GNO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PENDLE/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'PENDLE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.APE/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'APE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.KAVA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'KAVA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.IOTA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'IOTA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CAKE/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'CAKE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AXL/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'AXL/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PYTH/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'PYTH/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.KAIA/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'KAIA/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LUNC/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'LUNC/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ROSE/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ROSE/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BLUR/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'BLUR/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.OSMO/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'OSMO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.JTO/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'JTO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WOO/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'WOO/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FTT/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'FTT/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CRV/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'CRV/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ASTR/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ASTR/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TUSD/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'TUSD/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RAY/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'RAY/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ARKM/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ARKM/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.IOTX/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'IOTX/USDT'
+fee = 0.00075
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ENS/USD'
+datasource_exchange = 'binance'
+datasource_ticker = 'ENS/USDT'
+fee = 0.00075
+amount_by_quote = 1

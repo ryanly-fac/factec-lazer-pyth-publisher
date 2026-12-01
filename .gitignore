@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime artifacts
+*.lock
+*.bak
+*.bak.*
+*.log
+
+# Local scratch scripts (contain hardcoded API keys)
+test_file/
+
+# Secrets
+.env
+.env.*

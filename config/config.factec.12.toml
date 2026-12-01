@@ -1,0 +1,6707 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'Equity.US.EWH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EWH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FIG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FIG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FWDI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FWDI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NIO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NIO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STKE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STKE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SWDA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SWDA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TONX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TONX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VNGDF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VNGDF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JNPR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JNPR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JPM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JPM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.K/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'K'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AAL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AAL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BABA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BABA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BOTZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BOTZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HIMS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HIMS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VERB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VERB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KDP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KDP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KEY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KEY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KEYS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KEYS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KHC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KHC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KIM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KIM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KKR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KKR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KLAC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KLAC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KMB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KMB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KMI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KMI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KMX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KMX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KVUE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KVUE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.L/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'L'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LDOS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LDOS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LEN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LEN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LHX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LHX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LII/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LII'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LIN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LIN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LKQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LKQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LLY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LLY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LMT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LMT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LNT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LNT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LOW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LOW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LRCX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LRCX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LULU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LULU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LUV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LUV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LVS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LVS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LYB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LYB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LYV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LYV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MAA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MAA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MAR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MARA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MARA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MAS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MAS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MCD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MCD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MCHP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MCHP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MCK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MCK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MCO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MCO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MDB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MDB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MDLZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MDLZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MDT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MDT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MELI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MELI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MET/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MET'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.META/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'META'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MGM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MGM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MHK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MHK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MINT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MINT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MKC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MKC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MKTX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MKTX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MLM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MLM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MMC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MMC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MMM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MMM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MNST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MNST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MOH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MOH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MOS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MOS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MPC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MPC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MPWR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MPWR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MRK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MRK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MRNA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MRNA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MRVL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MRVL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSCI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSCI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSFT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSFT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSTR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSTR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MTB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MTB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MTCH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MTCH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MTD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MTD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NCLH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NCLH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NDAQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NDAQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NDSN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NDSN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NEE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NEE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NEM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NEM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NFLX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NFLX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NKE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NKE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NOC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NOC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NOW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NOW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NRG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NRG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NSC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NSC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NTAP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NTAP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NTRS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NTRS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NUE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NUE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVDA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVDA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NWS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NWS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NWSA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NWSA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NXPI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NXPI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.O/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'O'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ODFL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ODFL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OKE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OKE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OMC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OMC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ON/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ORCL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ORCL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ORLY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ORLY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OTIS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OTIS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OXY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OXY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PALL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PALL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PANW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PANW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PSKY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PSKY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PAYC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PAYC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PAYX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PAYX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PCAR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PCAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PCG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PCG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PDD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PDD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PEG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PEG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PEP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PEP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PFE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PFE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PFG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PFG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PGR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PGR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PHM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PHM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PKG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PKG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTBT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTBT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTDR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTDR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DAPP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DAPP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ESLT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ESLT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KRE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KRE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSTY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSTY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'nan'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PLTR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PLTR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PNC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PNC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PNR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PNR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PNW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PNW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PODD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PODD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.POOL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'POOL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PPG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PPG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PPL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PPL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PPLT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PPLT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PRU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PRU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PSA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PSA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PSX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PSX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PTC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PTC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PWR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PWR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PYPL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PYPL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QCOM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QCOM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QQQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QQQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RBLX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RBLX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RCL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RCL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RDDT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RDDT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.REG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'REG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.REGN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'REGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RIOT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RIOT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RJF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RJF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RKLB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RKLB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RMD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RMD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ROK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ROK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ROL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ROL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ROP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ROP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ROST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ROST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RSG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RSG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RTX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RTX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RVTY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RVTY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SBAC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SBAC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SBUX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SBUX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCHW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCHW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SHV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SHV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SHW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SHW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SIVR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SIVR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SJM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SJM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SLB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SLB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SMCI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SMCI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SNA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SNA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SNPS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SNPS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SOLV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SOLV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPGI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPGI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SRE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SRE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SWK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SWK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SWKS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SWKS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SYF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SYF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SYK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SYK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SYY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SYY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.T/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'T'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TAP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TAP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TDG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TDG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TDY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TDY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TEAM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TEAM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TECH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TECH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TEL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TEL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TER/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TER'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TFC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TFC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TFX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TFX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TGT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TGT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TJX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TJX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TLT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TLT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TMO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TMO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TMUS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TMUS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TPL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TPL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TPR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TPR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TRGP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TRGP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TRMB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TRMB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TROW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TROW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TRV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TRV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSCO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSCO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSLA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSLA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TTD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TTD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TTWO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TTWO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TXN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TXN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TXT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TXT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TYL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TYL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UAL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UAL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UBER/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UBER'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UDR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UDR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UHS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UHS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ULTA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ULTA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UNH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UNH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UNP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UNP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UPS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UPS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UPST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UPST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.URI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'URI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.USB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'USB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.USFR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'USFR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.USO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'USO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.V/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'V'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VICI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VICI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VLO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VLO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VLTO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VLTO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VMC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VMC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VOO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VOO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VRSK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VRSK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VRSN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VRSN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VRTX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VRTX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VTR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VTR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VTRS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VTRS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WAB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WAB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WAT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WAT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WBA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WBA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WBD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WBD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WDAY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WDAY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WDC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WDC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WEC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WEC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WELL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WELL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WFC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WFC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WMB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WMB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WMT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WMT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WRB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WRB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WTW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WTW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WYNN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WYNN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XEL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XEL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XOM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XOM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XYL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XYL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.YUM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'YUM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ZBH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ZBH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ZBRA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ZBRA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ZS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ZS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ZTS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ZTS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MCHI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MCHI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RIO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RIO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STRK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STRK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BNC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BNC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EXE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EXE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GLXY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GLXY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SHOP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SHOP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SLS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SLS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SSK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SSK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TKO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TKO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UFO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UFO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UPXI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UPXI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WSM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WSM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XYZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XYZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BLSH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BLSH'
+fee = 1.0
+amount_by_quote = 1
+[[publisher.product]]
+symbol = 'Equity.US.A/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'A'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AAPL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AAPL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ABBV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ABBV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ABNB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ABNB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ABT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ABT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ACGL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ACGL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ACN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ACN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ADBE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ADBE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ADI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ADI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ADM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ADM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ADP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ADP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ADSK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ADSK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AEE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AEE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AEP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AEP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AES/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AFL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AFL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AIG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AIG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AIZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AIZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AJG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AJG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AKAM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AKAM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ALB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ALB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ALGN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ALGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ALL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ALL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ALLE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ALLE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMAT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMAT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMCR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMCR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AME/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AME'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMGN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMGN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AMZN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AMZN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ANET/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ANET'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ANSS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ANSS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AON/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AOS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AOS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APTV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APTV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ASML/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ASML'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ATO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ATO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AVB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AVB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AVGO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AVGO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AVY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AVY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AWK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AWK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AXON/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AXON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AXP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AXP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AZN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AZN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AZO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AZO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BAC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BAC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BALL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BALL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BAX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BAX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BDX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BDX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BEN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BEN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BF-B/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BF.B'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BIIB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BIIB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BITB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BITB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BITS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BITS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BKNG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BKNG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BKR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BKR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BLDR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BLDR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BLK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BLK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BMY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BMY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BRK-A/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BRK.A'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BRK-B/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BRK.B'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BRO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BRO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BRRR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BRRR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BSX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BSX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTCO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTCO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTCW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTCW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BWA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BWA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BXP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BXP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.C/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'C'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CAG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CAG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CAH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CAH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CANG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CANG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CARR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CARR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CAT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CAT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CBOE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CBOE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CBRE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CBRE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CCEP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CCEP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CCI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CCI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CCL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CCL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CDNS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CDNS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CDW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CDW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CEG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CEG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CFG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CFG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CHD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CHD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CHRW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CHRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CHTR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CHTR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CINF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CINF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CLX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CLX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CMCSA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CMCSA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CME/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CME'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CMG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CMG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CMI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CMI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CMS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CMS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CNC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CNC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CNP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CNP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COIN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COIN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CPAY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CPAY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CPB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CPB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CPNG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CPNG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CPRT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CPRT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CPT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CPT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRWD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CSCO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CSCO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CSGP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CSGP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CSX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CSX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CTAS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CTAS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CTRA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CTRA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CTSH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CTSH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CTVA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CTVA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CVS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CVS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CVX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CVX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CZR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CZR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.D/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'D'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DAL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DAL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DASH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DASH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DAY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DAY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DDOG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DDOG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DECK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DECK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DEFI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DEFI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DELL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DELL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DFS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DFS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DGX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DGX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DHI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DHI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DHR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DHR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DIA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DIA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DIS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DIS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DLR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DLR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DLTR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DLTR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DOC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DOC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DOV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DOV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DOW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DOW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DPZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DPZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DRI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DRI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DTE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DTE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DUK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DUK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DVA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DVA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DVN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DVN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DXCM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DXCM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EBAY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EBAY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ECL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ECL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ED/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ED'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EEM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EEM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EFA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EFA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EFX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EFX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EIX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EIX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ELV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ELV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ENPH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ENPH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EOG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EOG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EPAM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EPAM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EQIX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EQIX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EQR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EQR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EQT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EQT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ERIE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ERIE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ES/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ESS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ESS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EVRG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EVRG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EXC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EXC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EXPD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EXPD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EXPE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EXPE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EXR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EXR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EZBC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EZBC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.F/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'F'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FANG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FANG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FAST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FAST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FBTC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FBTC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FCX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FCX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FDS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FDS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FDX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FDX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FFIV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FFIV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FICO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FICO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FIS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FIS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FITB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FITB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FMC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FMC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FOX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FOX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FOXA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FOXA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FRT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FRT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FSLR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FSLR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FTNT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FTNT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FTV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FTV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GBTC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GBTC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GDDY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GDDY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GEHC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GEHC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GEN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GEN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GEV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GEV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GFS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GFS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GILD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GILD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GIS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GIS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GLW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GLW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GME/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GME'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GNRC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GNRC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GOOG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GOOG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GOOGL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GOOGL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GOVT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GOVT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GPC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GPC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GPN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GPN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GRMN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GRMN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GWW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GWW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HAL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HAL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HAS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HAS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HBAN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HBAN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HCA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HCA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HES/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HES'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HIG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HIG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HII/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HII'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HLT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HLT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HODL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HODL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HOLX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HOLX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HON/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HON'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HOOD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HOOD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HPE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HPE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HPQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HPQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HRL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HRL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HSIC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HSIC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HSY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HSY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HUBB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HUBB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HUM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HUM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HWM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HWM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HYG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HYG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IAU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IAU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IBIT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IBIT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IBM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IBM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ICE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ICE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IDXX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IDXX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IEX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IEX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IFF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IFF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.INCY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'INCY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.INTC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'INTC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.INTU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'INTU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.INVH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'INVH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IPG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IPG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IQV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IQV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IRM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IRM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ISRG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ISRG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ITA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ITA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ITW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ITW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IVV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IVV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IVZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IVZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IWM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IWM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.J/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'J'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JBHT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JBHT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JBL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JBL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JCI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JCI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JKHY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JKHY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JNJ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JNJ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EWS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EWS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.URTH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'URTH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AEM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AEM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AGG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AGG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BHP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BHP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BIL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BIL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BND/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BNDX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BNDX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BSV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BSV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DFAC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DFAC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DGRO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DGRO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GRND/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GRND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IEF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IEF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IEFA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IEFA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IEMG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IEMG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IJH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IJH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IJR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IJR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ITOT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ITOT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IUSB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IUSB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IVE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IVE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IVW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IVW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IWB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IWB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IWD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IWD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IWF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IWF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IWR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IWR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IXUS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IXUS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JEPI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JEPI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JEPQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JEPQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JPST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JPST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LQD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LQD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MAGS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MAGS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MBB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MBB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MUB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MUB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QQQM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QQQM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QUAL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QUAL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RSP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RSP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCCO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCCO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCHB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCHB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCHD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCHD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCHF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCHF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCHG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCHG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SCHX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SCHX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SGML/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SGML'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SGOV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SGOV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SHY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SHY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SNAP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SNAP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SOXS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SOXS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SOXX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SOXX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPDW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPDW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPLG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPLG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPYG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPYG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPYV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPYV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SQQQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SQQQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TQQQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TQQQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSLQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSLQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.USMV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'USMV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VALE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VALE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VBR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VBR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VCIT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VCIT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VCSH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VCSH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VEA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VEA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VEU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VEU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VGIT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VGIT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VGK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VGK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VGT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VGT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VIG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VIG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VNQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VNQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VONG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VONG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VTEB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VTEB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VTI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VTI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VTV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VTV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VUG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VUG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VWO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VWO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VXUS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VXUS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VYM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VYM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.YANG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'YANG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.YINN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'YINN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRCL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRCL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SBET/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SBET'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VXX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VXX'
+fee = 1
+amount_by_quote = 1
+[[publisher.product]]
+symbol = 'Equity.US.AAAU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AAAU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AAPX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AAPX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AFRM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AFRM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AIQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AIQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ALAB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ALAB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.APLX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'APLX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ARKX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ARKX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ASTX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ASTX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.AVAV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'AVAV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBAI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBAI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBAX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBAX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBCA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBCA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBEU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBEU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBJP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBJP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BBUS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BBUS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BIDU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BIDU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BITF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BITF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BITX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BITX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BMNR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BMNR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BNKK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BNKK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BOXX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BOXX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTCI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTCI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTCL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTCL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTCS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTCS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTGO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTGO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BTOG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BTOG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BUFR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BUFR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.BYND/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'BYND'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CALF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CALF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CCJ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CCJ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CCUP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CCUP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CELH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CELH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CLS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CLS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COIW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COIW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.COWZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'COWZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CPER/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CPER'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRDO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRDO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRWU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRWU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CRWV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CRWV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.CWVX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'CWVX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DEFT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DEFT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DFDV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DFDV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DFIC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DFIC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DIHP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DIHP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DIVB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DIVB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DJTA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DJTA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DMAX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DMAX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DMH6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DMH6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DMM6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DMM6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DMZ5/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DMZ5'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.DUOL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'DUOL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EEMV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EEMV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EFAV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EFAV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EFG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EFG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EFV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EFV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMGF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMGF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMH6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMH6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMHY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMHY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMM6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMM6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMXC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMXC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EMZ5/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EMZ5'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ESGV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ESGV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETHA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETHA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETHU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETHU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETHV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETHV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETOR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETOR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ETU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ETU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EUAD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EUAD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EVUS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EVUS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EWY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EWY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EWZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EWZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EXOD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EXOD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EZET/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EZET'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EZU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'EZU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FBCG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FBCG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FCNCA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FCNCA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FERG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FERG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FETH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FETH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FGI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FGI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FIGR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FIGR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FLOT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FLOT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FLUT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FLUT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FRDM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FRDM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FUTU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FUTU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FWONA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'FWONA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GAME/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GAME'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GDMN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GDMN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GDX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GDX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GDXJ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GDXJ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GEMI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GEMI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GENI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GENI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GEVX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GEVX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GMEU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GMEU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GOOX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GOOX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GOVZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GOVZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GRAB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GRAB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GSST/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GSST'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.GVI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'GVI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HEFA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HEFA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HIMU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HIMU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HOOW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HOOW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HSDT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HSDT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HYBL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HYBL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HYD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HYD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HYDB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HYDB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.HYPD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'HYPD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IAGG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IAGG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IAUI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IAUI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ICSH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ICSH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ICVT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ICVT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IDV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IDV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IEO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IEO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IFRA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IFRA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IGE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IGE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IGEB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IGEB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IGV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IGV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.INDA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'INDA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IONQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IONQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IREN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IREN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ITB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ITB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ITM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ITM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IWMI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IWMI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IYR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IYR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IYRI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IYRI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IYT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IYT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IYW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IYW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.IYZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'IYZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JBBB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JBBB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JCPB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JCPB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JMUB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JMUB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JOBX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JOBX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JPLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'JPLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KNG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KNG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KTOS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KTOS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.KWEB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'KWEB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LABX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LABX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LGHL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LGHL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LVHI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LVHI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.LYFT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'LYFT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MAGX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MAGX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MEAR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MEAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MOAT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MOAT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSFX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSFX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSTU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSTU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSTW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSTW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MSTZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MSTZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MTUM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'MTUM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NAKA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NAKA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NBIS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NBIS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NEAR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NEAR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NEBX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NEBX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NET/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NET'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NFLU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NFLU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NIDH6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NIDH6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NIDM6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NIDM6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NIDU6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NIDU6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NLR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NLR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NMH6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NMH6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NMM6/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NMM6'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NMZ5/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NMZ5'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NOBL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NOBL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NULV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NULV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVDL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVDL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVDQ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVDQ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVDW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVDW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVDX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVDX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NVVE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'NVVE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OKLO/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OKLO'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OMFL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OMFL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.OPEN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'OPEN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PAVE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PAVE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PLTW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PLTW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.POCT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'POCT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.PURR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'PURR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QBTS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QBTS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QBTX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QBTX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QDTE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QDTE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QETH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QETH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.QUBX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'QUBX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RBLU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RBLU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.REM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'REM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RGTI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RGTI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RGTU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RGTU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.RIVN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'RIVN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ROBN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ROBN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.ROKU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'ROKU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SAP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SAP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SATS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SATS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SFM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SFM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SHLD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SHLD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SLV/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SLV'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SMH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SMH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SMIN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SMIN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SMR/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SMR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SMU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SMU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SMUP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SMUP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SNDK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SNDK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SNOU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SNOU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SNOW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SNOW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SOFI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SOFI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SONY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SONY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SOUN/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SOUN'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SOXL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SOXL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPOT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPOT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPXL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPXL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPYI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPYI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SPYM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SPYM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STRC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STRC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STRD/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STRD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STRF/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STRF'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STSS/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'STSS'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SUIG/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SUIG'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SVIX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SVIX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SVXY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'SVXY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TCOM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TCOM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TEM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TEM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TEMT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TEMT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TETH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TETH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TLTW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TLTW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TMFC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TMFC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TNA/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TNA'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSLL/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSLL'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSLT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSLT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSLW/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSLW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TSLZ/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TSLZ'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TURB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'TURB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UPSX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UPSX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.USHY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'USHY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UVIX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UVIX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.UVXY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'UVXY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VCRM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VCRM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VIXY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VIXY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VLUE/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VLUE'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VNM/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VNM'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VRT/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VRT'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VUSB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'VUSB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WEEK/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WEEK'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WGRX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WGRX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WIX/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WIX'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.WPAY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'WPAY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XBI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XBI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLB/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLB'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLI/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLI'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLU/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLU'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XLY/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XLY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.XOP/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'XOP'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.YBTC/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'YBTC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.YETH/USD'
+datasource_exchange = 'stocks'
+datasource_ticker = 'YETH'
+fee = 1
+amount_by_quote = 1

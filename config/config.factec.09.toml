@@ -1,0 +1,280 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'Crypto.BERASTONE/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'BERASTONE/USD'
+fee = 0.00075
+amount_by_quote = 1.0
+conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "BERASTONE-WETH" }, { exchange = "uniswap-v3-ethereum", ticker = "WETH-USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.TBTC/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'tBTC-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "tBTC-WBTC" }, { exchange = "binance", ticker = "WBTC/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.SOLVBTC/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'SOLVBTC-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "SOLVBTC-WBTC" }, { exchange = "binance", ticker = "WBTC/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.USDS/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'DAI/USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+conversion_info = [{ exchange = "binance", ticker = "USDT/DAI" }]
+
+#[[publisher.product]]
+#symbol = 'Crypto.CBBTC/USD'
+#datasource_exchange = 'synthetic'
+#datasource_ticker = 'cbBTC-USDT'
+#fee = 0.00075
+#amount_by_quote = 1.0
+#conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "cbBTC-WBTC" }, { exchange = "binance", ticker = "WBTC/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.STONE/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'STONE-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+conversion_info = [{ exchange = "pancakeswap-v3", ticker = "STONE-ETH" }, { exchange = "binance", ticker = "ETH/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.USDA/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'USDA-USDC'
+fee = 0.00075
+amount_by_quote = 1.0
+conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "USDA-agEUR" }, { exchange = "uniswap-v3-ethereum", ticker = "agEUR-USDC" }]
+
+[[publisher.product]]
+symbol = 'Crypto.PUFETH/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'pufETH-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "pufETH-WETH" }, { exchange = "uniswap-v3-ethereum", ticker = "WETH-USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.RSWETH/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'rswETH-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "uniswap-v3-ethereum", ticker = "rswETH-WETH" }, { exchange = "uniswap-v3-ethereum", ticker = "WETH-USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.BSOL/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'bSOL-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-orca", ticker = "SOL-bSOL" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+
+[[publisher.product]]
+symbol = 'Crypto.MOBY/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'MOBY-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-raydium", ticker = "SOL-MOBY" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.MSOL/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'mSOL-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-raydium", ticker = "SOL-mSOL" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.LST/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'LST-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-orca", ticker = "LST-SOL" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.INF/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'INF-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-orca", ticker = "SOL-INF" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.IOT/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'IOT-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-orca", ticker = "HNT-IOT" }, { exchange = "gateio", ticker = "HNT/USDT" }]
+
+
+[[publisher.product]]
+symbol = 'Crypto.ANON/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'ANON-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-raydium", ticker = "SOL-ANON" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+#[[publisher.product]]
+#symbol = 'Crypto.MLG/USD'
+#datasource_exchange = 'synthetic'
+#datasource_ticker = 'MLG-USDT'
+#fee = 0.00075
+#amount_by_quote = 10.0
+#conversion_info = [{ exchange = "sol-raydium", ticker = "MLG-SOL" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.YNE/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'YNE-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sol-raydium", ticker = "SOL-YNE" }, { exchange = "binance", ticker = "SOL/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.ALPHA/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'ALPHA-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sui-cetus", ticker = "ALPHA-SUI" }, { exchange = "binance", ticker = "SUI/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.AFSUI/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'AFSUI-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sui-cetus", ticker = "AFSUI-SUI" }, { exchange = "binance", ticker = "SUI/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.HASUI/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'HASUI-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sui-cetus", ticker = "HASUI-SUI" }, { exchange = "binance", ticker = "SUI/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.BUCK/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'BUCK-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sui-cetus", ticker = "BUCK-SUI" }, { exchange = "binance", ticker = "SUI/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.VSUI/USD'
+datasource_exchange = 'synthetic'
+datasource_ticker = 'VSUI-USDT'
+fee = 0.00075
+amount_by_quote = 10.0
+conversion_info = [{ exchange = "sui-cetus", ticker = "VSUI-SUI" }, { exchange = "binance", ticker = "SUI/USDT" }]
+
+[[publisher.product]]
+symbol = 'Crypto.RLB/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'RLB-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.LUSD/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'LUSD-USDC'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.EURC/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'EURC-USDC'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.WETH/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'WETH-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.SUSDE/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'sUSDe-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.GHO/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'GHO-USDC'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.USD0/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'USD0-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.EURA/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'agEUR-USDC'
+fee = 0.00075
+amount_by_quote = 0.1
+
+[[publisher.product]]
+symbol = 'Crypto.DEUSD/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'deUSD-USDC'
+fee = 0.00075
+amount_by_quote = 0.1
+
+[[publisher.product]]
+symbol = 'Crypto.SPOT/USD'
+datasource_exchange = 'uniswap-v3-ethereum'
+datasource_ticker = 'SPOT-USDC'
+fee = 0.00075
+amount_by_quote = 0.1
+
+[[publisher.product]]
+symbol = 'Crypto.LIS/USD'
+datasource_exchange = 'pancakeswap-v3'
+datasource_ticker = 'LISUSD-USDT'
+fee = 0.00075
+amount_by_quote = 1.0
+
+[[publisher.product]]
+symbol = 'Crypto.JLP/USD'
+datasource_exchange = 'sol-orca'
+datasource_ticker = 'JLP-USDC'
+fee = 0.00075
+amount_by_quote = 1.0

@@ -1,0 +1,3921 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 최신 quote 를 이 간격(ms)마다 한 번만 전송 (coalesce/throttle)
+send_interval_ms = 25
+# 가격 변화가 없어도 이 주기(ms) 안에는 무조건 재전송 (relayer 5s drop 방지)
+keepalive_ms = 1000
+
+[[publisher.product]]
+symbol = 'Equity.JP.2432/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2432/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2501/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2501/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2502/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2502/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2503/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2503/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2768/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2768/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2801/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2801/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2802/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2802/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2871/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2871/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.2914/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.2914/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3086/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3086/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3092/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3092/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3099/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3099/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3289/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3289/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3382/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3382/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3401/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3401/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3402/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3402/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3405/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3405/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3407/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3407/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3436/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3436/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3659/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3659/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.3861/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.3861/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4004/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4004/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4005/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4005/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4021/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4021/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4042/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4042/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4043/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4043/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4061/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4061/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4063/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4063/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4151/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4151/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4183/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4183/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4188/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4188/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4208/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4208/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4307/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4307/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4324/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4324/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4385/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4385/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4452/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4452/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4502/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4502/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4503/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4503/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4506/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4506/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4507/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4507/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4519/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4519/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4523/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4523/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4543/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4543/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4568/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4568/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4578/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4578/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4661/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4661/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4689/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4689/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4704/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4704/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4751/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4751/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4755/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4755/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4901/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4901/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4902/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4902/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.4911/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.4911/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5019/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5019/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5020/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5020/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5101/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5101/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5108/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5108/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5201/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5201/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5214/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5214/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5233/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5233/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5301/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5301/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5332/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5332/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5333/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5333/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5401/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5401/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5406/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5406/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5411/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5411/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5631/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5631/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5706/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5706/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5711/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5711/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5713/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5713/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5714/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5714/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5801/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5801/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5802/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5802/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.5831/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.5831/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6098/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6098/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6103/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6103/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6113/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6113/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6178/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6178/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6273/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6273/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6301/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6301/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6302/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6302/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6305/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6305/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6326/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6326/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6361/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6361/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6367/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6367/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6471/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6471/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6472/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6472/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6473/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6473/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6479/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6479/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6501/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6501/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6503/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6503/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6504/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6504/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6506/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6506/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6526/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6526/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6532/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6532/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6594/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6594/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6645/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6645/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6674/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6674/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6701/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6701/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6702/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6702/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6723/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6723/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6724/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6724/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6752/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6752/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6753/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6753/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6762/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6762/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6770/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6770/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6841/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6841/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6857/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6857/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6861/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6861/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6902/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6902/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6952/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6952/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6954/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6954/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6963/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6963/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6971/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6971/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6976/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6976/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6981/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6981/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.6988/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.6988/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7004/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7004/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7012/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7012/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7013/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7013/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7186/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7186/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7201/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7201/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7202/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7202/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7205/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7205/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7211/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7211/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7261/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7261/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7267/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7267/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7269/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7269/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7270/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7270/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7272/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7272/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7453/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7453/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7731/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7731/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7733/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7733/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7735/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7735/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7741/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7741/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7751/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7751/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7752/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7752/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7762/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7762/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7832/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7832/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7911/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7911/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7912/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7912/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.7951/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.7951/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8001/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8001/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8002/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8002/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8015/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8015/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8031/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8031/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8035/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8035/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8053/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8053/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8058/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8058/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8233/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8233/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8252/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8252/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8253/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8253/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8267/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8267/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8304/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8304/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8308/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8308/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8309/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8309/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8316/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8316/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8331/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8331/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8354/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8354/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8411/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8411/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8591/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8591/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8601/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8601/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8604/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8604/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8630/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8630/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8697/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8697/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8725/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8725/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8750/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8750/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8766/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8766/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8795/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8795/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8801/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8801/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8802/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8802/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8804/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8804/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.8830/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.8830/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9001/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9001/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9005/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9005/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9007/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9007/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9008/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9008/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9009/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9009/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9020/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9020/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9021/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9021/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9022/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9022/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9064/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9064/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9101/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9101/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9104/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9104/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9107/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9107/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9147/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9147/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9201/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9201/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9202/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9202/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9432/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9432/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9433/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9433/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9434/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9434/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9501/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9501/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9502/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9502/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9503/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9503/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9531/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9531/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9532/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9532/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9602/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9602/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9735/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9735/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9766/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9766/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9843/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9843/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.JP.9983/JPY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.JP.9983/JPY'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDX/USD'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USOL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USOL/USD'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.UP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.UP/USD'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.YZY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.YZY/USD'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GP/USD'
+fee = 1.0
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AAPLX/AAPL.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AAPLX/AAPL.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.COINX/COIN.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.COINX/COIN.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CRCLX/CRCL.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CRCLX/CRCL.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GOOGLX/GOOGL.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GOOGLX/GOOGL.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HOODX/HOOD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HOODX/HOOD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HWHLP/USDC.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HWHLP/USDC.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MCDX/MCD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MCDX/MCD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.METAX/META.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.METAX/META.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MSTRX/MSTR.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MSTRX/MSTR.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MTBILL/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MTBILL/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NVDAX/NVDA.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NVDAX/NVDA.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.QQQX/QQQ.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.QQQX/QQQ.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SPYX/SPY.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SPYX/SPY.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STKAPT/KAPT.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.STKAPT/KAPT.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TSLAX/TSLA.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TSLAX/TSLA.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WHLP/USDC.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.WHLP/USDC.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.YUTY/UTY.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.YUTY/UTY.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Rates.EPE-USDC'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Rates.EPE-USDC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Rates.EYE-USDC'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Rates.EYE-USDC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CASH/RD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CASH/RD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DBUSDC/USDC.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DBUSDC/USDC.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DEJTRSY/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DEJTRSY/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EBTC/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.EBTC/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EGUSDC/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.EGUSDC/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ESUI/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ESUI/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ETHIRD/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ETHIRD/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EXBTC/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.EXBTC/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EXOD.SS/EXOD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.EXOD.SS/EXOD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FWDI.SS/FWDI.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.FWDI.SS/FWDI.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HAHYPE/HYPE.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HAHYPE/HYPE.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HWUSD/USDC.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HWUSD/USDC.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HYUSD/JITOSOL.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HYUSD/JITOSOL.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.IFOGO/FOGO.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.IFOGO/FOGO.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.KHYPE/HYPE.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.KHYPE/HYPE.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NALPHA/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NALPHA/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NBASIS/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NBASIS/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NFLXX/NFLX.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NFLXX/NFLX.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NOPAL/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NOPAL/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NTBILL/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NTBILL/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NWISDOM/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NWISDOM/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SCHUSD/CHUSD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SCHUSD/CHUSD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SHYPE/HYPE.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SHYPE/HYPE.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SHYUSD/JITOSOL.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SHYUSD/JITOSOL.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SMON/MON.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SMON/MON.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SOLVBTC/BTC.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SOLVBTC/BTC.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SPL.SUSDU/USDU.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SPL.SUSDU/USDU.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STFOGO/FOGO.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.STFOGO/FOGO.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.THBILL/USDC.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.THBILL/USDC.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TSUSDE/USDE.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TSUSDE/USDE.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.VHYPE/HYPE.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.VHYPE/HYPE.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XAUM/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XAUM/USD.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XSOL/JITOSOL.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XSOL/JITOSOL.RR'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.Index.CRT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.Index.CRT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.CN.510310/CNY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.CN.510310/CNY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.CN.510330/CNY'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.CN.510330/CNY'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.2Z/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.2Z/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AAPLX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AAPLX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.APEX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.APEX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ASTER/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ASTER/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AUDD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AUDD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AVNT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AVNT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BUCKET.USDB/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BUCKET.USDB/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CAMP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CAMP/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CASH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CASH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CC/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CC/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.COINX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.COINX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CRCLX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CRCLX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ELIZAOS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ELIZAOS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EURCV/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.EURCV/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.EVAA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.EVAA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FF/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.FF/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GOLD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GOLD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GOOGLX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GOOGLX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HEMI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HEMI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HOLO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HOLO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HOODX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HOODX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ICX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ICX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.Index.EXOD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.Index.EXOD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.Index.FWDI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.Index.FWDI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.Index.GLXY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.Index.GLXY/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.INX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.INX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.JUPUSD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.JUPUSD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.KNTQ/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.KNTQ/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LINEA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.LINEA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LIT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.LIT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LMTS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.LMTS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MCDX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MCDX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MET/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MET/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.METAX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.METAX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MMT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MMT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MSTRX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MSTRX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.CHUSD/USDT0'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.CHUSD/USDT0'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.RCUSD+/RCUSD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.RCUSD+/RCUSD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.USCC/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.USCC/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.USTB/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.USTB/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.USX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.USX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.XBTC/USDC'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.XBTC/USDC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAV.XHYPE/USDC'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAV.XHYPE/USDC'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NFLXX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NFLXX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NIGHT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NIGHT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NOBODY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NOBODY/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NVDAX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NVDAX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ORE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ORE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.P33/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.P33/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.QQQX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.QQQX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.REX33/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.REX33/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RION/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.RION/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SEDA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SEDA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SPYX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SPYX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STBL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.STBL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SUN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SUN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SYRUPUSDC/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SYRUPUSDC/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.T/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.T/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TIBBIR/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TIBBIR/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TSLAX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TSLAX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TWT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TWT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDAI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDAI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDF/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDF/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XPL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XPL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XSGD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XSGD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000100/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000100/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000150/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000150/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000270/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000270/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000660/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000660/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000720/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000720/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000810/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000810/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.000880/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000880/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.001040/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.001040/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.003230/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.003230/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.003490/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.003490/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.003550/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.003550/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.003670/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.003670/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.004020/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.004020/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.005380/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.005380/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.005490/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.005490/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.005830/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.005830/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.005930/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.005930/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.005940/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.005940/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.006260/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.006260/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.006400/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.006400/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.006800/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.006800/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.007660/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.007660/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.009150/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.009150/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.009540/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.009540/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.009830/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.009830/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.010120/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.010120/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.010130/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.010130/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.010140/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.010140/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.010620/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.010620/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.010950/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.010950/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.011200/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.011200/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.012330/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.012330/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.012450/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.012450/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.015760/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.015760/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.016360/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.016360/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.017670/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.017670/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.018260/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.018260/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.021240/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.021240/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.024110/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.024110/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.028050/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.028050/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.028260/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.028260/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.029780/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.029780/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.030200/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.030200/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.032640/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.032640/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.032830/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.032830/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.033780/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.033780/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.034020/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.034020/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.034220/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.034220/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.034730/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.034730/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.035250/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.035250/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.035420/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.035420/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.035720/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.035720/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.036570/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.036570/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.039490/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.039490/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.042660/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.042660/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.042700/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.042700/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.047050/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.047050/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.047810/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.047810/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.051900/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.051900/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.051910/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.051910/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.055550/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.055550/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.064350/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.064350/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.064400/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.064400/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.066570/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.066570/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.068270/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.068270/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.071050/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.071050/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.078930/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.078930/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.079550/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.079550/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.086280/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.086280/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.086790/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.086790/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.088980/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.088980/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.090430/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.090430/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.096770/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.096770/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.097950/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.097950/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.105560/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.105560/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.138040/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.138040/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.138930/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.138930/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.161390/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.161390/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.175330/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.175330/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.180640/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.180640/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.207940/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.207940/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.241560/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.241560/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.251270/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.251270/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.259960/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.259960/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.267250/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.267250/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.267260/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.267260/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.271560/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.271560/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.272210/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.272210/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.278470/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.278470/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.298040/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.298040/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.307950/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.307950/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.316140/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.316140/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.323410/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.323410/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.326030/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.326030/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.329180/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.329180/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.352820/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.352820/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.373220/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.373220/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.377300/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.377300/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.402340/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.402340/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.KR.443060/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.443060/KRW'
+fee = 1
+amount_by_quote = 1
+
+
+
+[[publisher.product]]
+symbol = 'Equity.KR.000660/KRW'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.KR.000660/KRW'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FWDI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.FWDI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.JD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.JD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.STKE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.STKE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.TONX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.TONX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.NIO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.NIO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.K/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.K/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.LL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.MMC/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.MMC/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ELON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ELON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.FIG/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.FIG/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.EWH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.EWH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.SWDA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.SWDA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.US.VNGDF/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.US.VNGDF/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WEN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.WEN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SUIUSD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SUIUSD/USD'
+fee = 1
+amount_by_quote = 1
+
+
+[[publisher.product]]
+symbol = 'Crypto.USD*/USD.RR'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SUIUSD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Equity.HK.3887-HK/HKD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Equity.HK.3887-HK/HKD'
+fee = 1
+amount_by_quote = 1
+
+
+
+[[publisher.product]]
+symbol = 'Crypto.PI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.PI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SATS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SATS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CETUS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CETUS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CORE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CORE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CRO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CRO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CSPR/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CSPR/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.IP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.IP/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LEO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.LEO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MERL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MERL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MORPHO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MORPHO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.OKB/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.OKB/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.OMI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.OMI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PRCL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.PRCL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.RON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SAFE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SAFE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STETH/ETH'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.STETH/ETH'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.STETH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.STETH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.VINE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.VINE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XAUT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XAUT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ZETA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ZETA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ZEUS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ZEUS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ATH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ATH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MEW/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MEW/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BNB/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BNB/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ANON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ANON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BSOL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BSOL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.INF/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.INF/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.JLP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.JLP/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.LST/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.LST/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MOBY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MOBY/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MSOL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MSOL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.RSWETH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.RSWETH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ECHO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ECHO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AKT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AKT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AURORA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AURORA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AVAIL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AVAIL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BBSOL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BBSOL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BOBA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BOBA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.COOK/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.COOK/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DBR/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DBR/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DEEP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DEEP/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DEGEN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DEGEN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DRIFT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DRIFT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HYPER/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HYPER/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.KMNO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.KMNO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.METH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.METH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NAVX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NAVX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NEON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NEON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.POL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.POL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PONKE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.PONKE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.POPCAT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.POPCAT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PRIME/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.PRIME/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PYUSD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.PYUSD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SCA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SCA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TAIKO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TAIKO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.TOKEN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.TOKEN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDY/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WAL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.WAL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WCT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.WCT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WOJAK/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.WOJAK/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XDC/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XDC/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.XRD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.XRD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ZORA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ZORA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.AMI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.AMI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BLAST/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BLAST/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MAG7-SSI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MAG7-SSI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ZEX/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ZEX/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.A/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.A/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BABYDOGE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BABYDOGE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BLUE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BLUE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BRETT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BRETT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CBDOGE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CBDOGE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CHILLGUY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CHILLGUY/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DEXE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DEXE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.DMC/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.DMC/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.F/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.F/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.FLR/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.FLR/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GPS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GPS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HIPPO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HIPPO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HUMA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HUMA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.HYPE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.HYPE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.JASMY/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.JASMY/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MICHI/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MICHI/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MNDE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MNDE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MOODENG/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MOODENG/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MTRG/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MTRG/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NEXO/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NEXO/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.NS/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.NS/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ORCA/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ORCA/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.PENGU/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.PENGU/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SEND/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SEND/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SIGN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SIGN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SOON/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SOON/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SOPH/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SOPH/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.USDD/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.USDD/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.VIRTUAL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.VIRTUAL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.BAN/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.BAN/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CAT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CAT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.CBXRP/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.CBXRP/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.COW/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.COW/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.GOAT/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.GOAT/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.ME/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.ME/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MOVE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MOVE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.WELL/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.WELL/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MOBILE/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MOBILE/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.MOG/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.MOG/USD'
+fee = 1
+amount_by_quote = 1
+
+[[publisher.product]]
+symbol = 'Crypto.SPX6900/USD'
+datasource_exchange = 'replicate-pythagent'
+datasource_ticker = 'Crypto.SPX6900/USD'
+fee = 1
+amount_by_quote = 1

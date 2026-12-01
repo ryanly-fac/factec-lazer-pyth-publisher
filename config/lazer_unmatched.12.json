@@ -1,0 +1,21 @@
+{
+  "count": 3,
+  "saved_at": 1783316416,
+  "unmatched": [
+    {
+      "symbol": "Equity.US.FI/USD",
+      "datasource_exchange": "stocks",
+      "datasource_ticker": "FI"
+    },
+    {
+      "symbol": "Equity.US.EWS/USD",
+      "datasource_exchange": "stocks",
+      "datasource_ticker": "EWS"
+    },
+    {
+      "symbol": "Equity.US.STSS/USD",
+      "datasource_exchange": "stocks",
+      "datasource_ticker": "STSS"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[publisher]
+
+[publisher.agent]
+# Pyth Lazer Agent JSON-RPC 엔드포인트 (/v1/jrpc 필수)
+pythnet_endpoint = "ws://127.0.0.1:18910/v1/jrpc"
+pythtest_endpoint = "ws://127.0.0.1:8910/v1/jrpc"
+# 고정 주기 전송: 200ms 마다 1건 = 5/s (coalesce)
+send_interval_ms = 200
+# keepalive 를 send_interval 과 동일하게 → 변화 없어도 매 tick(200ms) 무조건 전송
+keepalive_ms = 200
+
+[[publisher.product]]
+symbol = 'Crypto.BTC/USD'
+datasource_exchange = 'binanceusdm'
+datasource_ticker = 'BTC/USDT'
+average_with = ['BTC/USDC']
+fee = 0.00075
+amount_by_quote = 650000
